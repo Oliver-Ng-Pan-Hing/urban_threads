@@ -1,0 +1,122 @@
+main{
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  padding: 1em;
+}
+
+.shop_container{
+    /* background-color: lightblue; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    
+    width: 100%;
+}
+
+.product_outer_container{
+    /* background-color: lightgreen; */
+    display: flex;
+    flex-wrap: wrap;
+    
+    justify-content: space-evenly;
+    gap: 1em;
+    width: 100%;
+}
+
+.product_container{
+    /* border: 1px solid green; */
+    margin-top: 1em;
+    width: 25%;
+   
+}
+
+.product_image{
+    width: 100%;
+    height: 350px;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.product_title{
+    font-weight: 600;
+    margin: 0.5em 0;
+    font-size: 1.3rem;
+    
+}
+
+.product_description{
+    font-weight: 400;
+    margin-bottom: 0.5em;
+    font-size: 1rem;
+}
+
+.product_price{
+    margin: 0.75em 0;
+}
+
+.product_category{
+    margin: 0.75em 0;
+}
+
+.add_to_basket{
+    width: 100%;
+    padding: 0.5em 0;
+    font-size: 1rem;
+    background-color: var(--color-sage);
+    outline: none;
+    border: none;
+    color: var(--color-background);
+    transition: 0.2s;
+}
+
+.add_to_basket:hover{
+    background-color: var(--color-espresso);
+    color: var(--color-background);
+    cursor: pointer;
+    border-radius: 0.75em;
+}
+
+/* .product1{
+    background-image: url("./resources/Products/buttonup.jpg");
+}
+
+.product2{
+      background-image: url("./resources/Products/buttonup2.jpg");
+}
+
+.product3{
+      background-image: url("./resources/Products/shirt.jpg");
+}
+
+.product4{
+      background-image: url("./resources/Products/trousers.jpg");
+}
+
+.product5{
+      background-image: url("./resources/Products/poloneck.jpg");
+}
+
+.product6{
+      background-image: url("./resources/Products/buttonup3.jpg");
+}
+
+.product7{
+      background-image: url("./resources/Products/scarves.jpg");
+}
+
+.product8{
+      background-image: url("./resources/Products/bag2.jpg");
+}
+
+.product9{
+      background-image: url("./resources/Products/apron.jpg");
+} */
+
+
+
+
+

@@ -1,0 +1,274 @@
+:root {
+  /* Backgrounds */
+  --color-background: #F5F0E8;
+  --color-surface: #FFFFFF;
+  --color-secondary: #E5D9C9;
+
+  /* Brand colours */
+  --color-sand: #CBB9A5;
+  --color-taupe: #A68D76;
+  --color-brown: #735A47;
+  --color-espresso: #382D27;
+
+  /* Accent */
+  --color-sage: #929582;
+
+  /* Text */
+  --color-heading: #382D27;
+  --color-text: #735A47;
+}
+
+
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+}
+
+.login_hero{
+    display: flex;
+    width: 100%;
+}
+
+.login_hero_left{
+    width: 25%;
+
+    background-image: url("./resources/login3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 800px; 
+   
+}
+.login_hero_middle{
+    width: 50%;
+    margin-top: 3em;
+}
+
+.login-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    gap: 1em;
+    margin: 2.5em;
+    padding: 2em 1em;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 35px rgba(56, 45, 39, 0.25);
+    background-color: var(--color-sand);
+}
+
+.login-section{
+    /* background-color: lightblue; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+.login-section h1{
+    font-weight: 400;
+    margin-bottom: 1em;
+    margin-top: 1em;
+}
+
+.status{
+    display: flex;
+    gap: 1em;
+    margin-left: 0.75em;
+}
+
+.name{
+width: 80%;
+}
+.name-input{
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+    font-size: 1.2rem;
+}
+.email{
+width: 80%;
+}
+.email-input{
+    
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+    font-size: 1.2rem;
+}
+.password{
+width: 80%;
+}
+.password-input{
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+    font-size: 1.2rem;
+}
+input{
+    width: 100%;
+}
+
+/* INCORRECT MODAL */
+.incorrect_login_modal{
+    /* background-color: lightblue; */
+    margin-top: 1em;
+    font-size: 1rem;
+    color: rgb(187, 1, 1);
+    font-weight: 600;
+    text-transform: uppercase;
+    width: 80%;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.incorrect_sign_up_modal{
+    /* background-color: lightblue; */
+    margin-top: 1em;
+    font-size: 1rem;
+    color: rgb(187, 1, 1);
+    font-weight: 600;
+    text-transform: uppercase;
+    width: 80%;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#has_account{
+    margin-top: 1em;
+    font-size: 1rem;
+    color: rgb(40, 110, 0);
+    font-weight: 600;
+    text-transform: uppercase;
+    width: 100%;
+    text-align: center;
+}
+
+
+.login-section a{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+
+.login_or_sign_up{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    /* background-color: green; */
+    width: 80%;
+}
+
+.login_or_sign_up span{
+    font-size: 1.2rem;
+}
+
+.login{
+    padding: 0.5em 2em;
+    
+    font-size: 1.7rem;
+    background-color: var(--color-brown);
+    color: var(--color-background);
+    outline: none;
+    border: none;
+    transition: 0.1s;
+}
+.login:hover{
+    background-color: var(--color-secondary);
+    cursor: pointer;
+    color: var(--color-espresso);
+}
+
+.sign-up{
+    font-size: 1.5rem;
+}
+
+.sign-up a{
+    display: flex;
+    gap: 1em;
+}
+
+.sign-up button{
+    cursor: pointer;
+    padding: 0.5em 1.5em;
+    
+    font-size: 1.7rem;
+    background-color: var(--color-brown);
+    color: var(--color-background);
+    outline: none;
+    border: none;
+    transition: 0.1s;
+}
+.sign-up button:hover{
+    background-color: var(--color-secondary);
+    cursor: pointer;
+    color: var(--color-espresso);
+}
+
+.welcome{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1em;
+}
+
+.welcome h1{
+    font-weight: 400;
+}
+
+.welcome img {
+    width: 300px;
+    margin-left: 1em;
+}
+
+
+.login_hero_right{
+    width: 25%;
+
+    background-image: url("./resources/login1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 800px; 
+}
+
+.login_hero-2{
+    background-color: var(--color-espresso);
+    display: flex;
+    width: 100%;
+    padding-top: 2em;
+}
+
+.login_hero_left-2{
+    border-right: 3px solid var(--color-taupe);
+    width: 33.33%;
+
+    background-image: url("./resources/login4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 700px; 
+   
+}
+.login_hero_middle-2{
+    border-right: 3px solid var(--color-taupe);
+    width: 33.33%;
+    
+    background-image: url("./resources/login5.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 700px; 
+   
+}
+.login_hero_right-2{
+    width: 33.33%;
+
+    background-image: url("./resources/login6.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 700px; 
+}

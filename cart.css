@@ -1,0 +1,130 @@
+.cart_container{
+    display: flex;
+    flex-direction: column;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+.cart_details_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 1em;
+}
+
+.cart_first_section{
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    
+}
+
+.cart_heading{
+    padding-top: 0.25em;
+}
+
+.cart_summary_container{
+    background-color: var(--color-sand);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 1em;
+    width: 25%;
+}
+
+.cart_total{
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+.cart_proceed{
+    width: 100%;
+    padding: 0.5em 0;
+    font-size: 1.1rem;
+    border: none;
+    outline: none;
+    background-color: var(--color-sage);
+    color: var(--color-background);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cart_proceed:hover{
+    background-color: var(--color-espresso);
+    color: var(--color-background);
+    cursor: pointer;
+    border-radius: 0.75em;
+}
+
+.cart_product_container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75em;
+    width: 100%;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.product_container{
+    margin-top: 1.25em;
+    width: 30%;
+}
+
+.product_image{
+    /* background-image: url("./resources/Products/buttonup.jpg"); */
+    width: 100%;
+    height: 350px;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.product_title{
+    font-weight: 600;
+    margin: 0.5em 0;
+    font-size: 1.3rem;
+    
+}
+
+.product_description{
+    font-weight: 400;
+    margin-bottom: 0.5em;
+    font-size: 1rem;
+}
+
+.product_price{
+    margin: 0.75em 0;
+}
+
+.product_category{
+    margin: 0.75em 0;
+}
+
+.product_amount{
+    margin: 0.75em 0;
+    color: rgb(40, 110, 0);
+    font-weight: 800;
+}
+
+.remove_from_basket{
+    width: 100%;
+    padding: 0.5em 0;
+    font-size: 1rem;
+    background-color: var(--color-sage);
+    outline: none;
+    border: none;
+    color: var(--color-background);
+    transition: 0.2s;
+}
+
+.remove_from_basket:hover{
+    background-color: var(--color-espresso);
+    color: var(--color-background);
+    cursor: pointer;
+    border-radius: 0.75em;
+}

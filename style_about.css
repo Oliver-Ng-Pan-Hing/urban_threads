@@ -1,0 +1,99 @@
+:root {
+  /* Backgrounds */
+  --color-background: #F5F0E8;
+  --color-surface: #FFFFFF;
+  --color-secondary: #E5D9C9;
+
+  /* Brand colours */
+  --color-sand: #CBB9A5;
+  --color-taupe: #A68D76;
+  --color-brown: #735A47;
+  --color-espresso: #382D27;
+
+  /* Accent */
+  --color-sage: #929582;
+
+  /* Text */
+  --color-heading: #382D27;
+  --color-text: #735A47;
+}
+
+
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+}
+
+.about_us_hero{
+    display: flex;
+    width: 100%;
+}
+
+.about_us_hero_left{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.about_us_hero_left h1{
+    margin-top: 1.5em;
+    font-weight: 400;
+    margin-bottom: 0.5em;
+    font-size: 2.5rem;
+}
+.about_us_hero_left p{
+    margin-top: 1em;
+    width: 75%;
+    text-align: center;
+    font-size: 1.25rem;
+    line-height: 2rem;
+}
+
+.about_us_hero_right{
+    width: 50%;
+
+    background-image: url("./resources/about_us_1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 700px; 
+}
+
+.about_us_hero-2{
+    display: flex;
+    width: 100%;
+}
+
+.about_us_hero_left-2{
+    width: 50%;
+    background-image: url("./resources/about_us_2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+    height: 700px; 
+ 
+}
+
+.about_us_hero_right-2{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about_us_hero_right-2 h1{
+    margin-top: 1.75em;
+    font-weight: 400;
+    margin-bottom: 0.5em;
+    font-size: 2.5rem;
+}
+.about_us_hero_right-2 p{
+    margin-top: 1em;
+    width: 75%;
+    text-align: center;
+    font-size: 1.25rem;
+    line-height: 2.25rem;
+}
