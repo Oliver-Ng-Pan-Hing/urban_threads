@@ -281,15 +281,17 @@
 @media (max-width: 590px) {
 
         .welcome_modal{
-            width: 90%;
+            width: 100%;
+            padding-left: 0.5em;
         }
 
         .navbar{
-            width: 90%;    
+            width: 100%; 
+            padding-left: 0.5em;   
         }
 
         .browser-container{
-            width: 90%;
+            width: 100%;
         }
         
 
@@ -356,76 +358,34 @@
 
 }
 
-@media (max-width: 485px) {
-        .welcome_modal{
-            font-size: 0.85rem;
-        }
-
-         .hero-1-imgs {
-            height: 175px;
-        }
-
-        .logo{
-            width: 200px;
-        }
-
-        .navbar{
-            height: 40px;
-        }
-
-        .menu-icon{
-            scale: 0.8;
-            padding-right: 0;
-        }
-
-        .outer-search-icon{
-            padding-right: 0;
-        }
-
-        .search-icon{
-            scale: 0.85;
-        }
-
-        #logout{
-            scale: 0.75;
+@media (max-width: 450px) {
+       
+        .sign-out{
+            display: none;
         }
         #sign_out{
         padding: 0 0.65em;
        }
 
-       .cart-button{
-        padding: 0 0.65em;
-       }
-
-       .shopping-bag{
-        scale: 0.75;
-       }
-
        .logo-2{
         width: 250px;
        }
-
-       .hero-text-2{
-        margin-top: 2em;
-        font-size: 0.6rem;
+       
+       .outer-search-icon{
+            display: none;
        }
-
-       .hero-2-right{
-        height: 200px;
-       }
-        
       
 }
 
 @media (max-width: 415px) {
         .welcome_modal{
-            font-size: 0.75rem;
+            font-size: 0.85rem;
         }
         
-         .hero-1-imgs {
+        .hero-1-imgs {
             height: 150px;
         }
-
+/*
         .logo{
             width: 150px;
         }
@@ -478,5 +438,5 @@
        .hero-2-right{
         height: 175px;
        }
-        
+         */
 }
