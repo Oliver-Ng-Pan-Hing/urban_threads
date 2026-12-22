@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -44,11 +45,19 @@
             </div>         
 
             <div class="nav-right">
-                <div class="search-icon">
+
+                <div class="menu-icon-container">
+                    <span class="material-symbols-outlined menu-icon">menu</span>
+                </div>
+                
+                <div class="search-icon outer-search-icon">
                     <span class="material-symbols-outlined search-icon">search</span>
                 </div> 
                 
-                <div id="sign_out" class="sign-out">Sign Out</div> 
+                <div id="sign_out" class="sign-out">
+                    <span class="sign-out-span">Sign Out</span> 
+                    <span id="logout" class="material-symbols-outlined logout">logout</span>
+                </div> 
                                                              
                 <a href="cart.html" target="_blank">
                     <button class="cart-button">
@@ -63,13 +72,13 @@
 
         <main>
             <div class="hero-1">
-                <div class="hero-1-left">
+                <div class="hero-1-imgs hero-1-left">
 
                 </div>
-                <div class="hero-1-middle">
+                <div class="hero-1-imgs hero-1-middle">
 
                 </div>  
-                <div class="hero-1-right">
+                <div class="hero-1-imgs hero-1-right">
 
                 </div>               
             </div>
@@ -90,8 +99,10 @@
                     </a>
                 </div>
 
-                <div class="hero-2-right">
-                </div>     
+                <div class="hero-2-right-container">
+                    <div class="hero-2-right">
+                    </div>     
+                </div>                
 
             </div>
 

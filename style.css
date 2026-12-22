@@ -72,6 +72,7 @@ body{
 .navbar{
     /* background-color: green; */
     width: 85%;
+    height: 64px;
     display: flex;
     justify-content: space-between;
     align-items: center;   
@@ -116,6 +117,9 @@ a{
 
 .sign-out{
     background-color: var(--color-sage);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 1.5em 1.25em;
     transition: 0.2s ease-in-out;    
 }
@@ -124,6 +128,14 @@ a{
     border-radius: 1em;
     background-color: var(--color-taupe);
     color: var(--color-background);
+}
+
+#logout{
+    display: none;
+}
+
+.menu-icon-container{
+    display: none;
 }
 
 .search-icon{
@@ -166,7 +178,7 @@ main{
 .hero-1-left{
     border-right: 2px solid var(--color-surface);
     width: 33.33%;
-
+   
     background-image: url("./resources/hero1-1.jpg");
     background-size: cover;
     background-position: center;
@@ -248,8 +260,13 @@ main{
     color: none;
 }
 
-.hero-2-right{
+.hero-2-right-container{
     width: 55%;
+}
+
+.hero-2-right{
+    width: 100%;
+    aspect-ratio: 1 / 1.5;
     background-image: url("./resources/qq.png");
     background-size: cover;
     background-position: bottom;

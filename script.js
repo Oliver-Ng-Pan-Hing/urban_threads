@@ -84,6 +84,10 @@ class App {
         this.$incorrectSignUpModal = document.querySelector(".incorrect_sign_up_modal")
         this.$hasAccount = document.getElementById("has_account")
 
+    // add modal
+    this.$addedModal = document.querySelector(".added_modal")
+    this.$addedModalMessage = document.querySelector(".added_modal_message")
+
     // buttons
         this.$loginButton = document.getElementById("login_button")
         this.$signUpButton = document.getElementById("sign_up_button")
@@ -132,6 +136,7 @@ class App {
             if(event.target.classList.contains("add_to_basket")){
                 const productId = event.target.dataset.productId     
                 this.addToBasket(productId)
+                this.displayAddModal(productId)
             }
         })}
 
@@ -141,41 +146,32 @@ class App {
             if(event.target.classList.contains("remove_from_basket")){
                 const productId = event.target.dataset.productId     
                 this.removeFromBasket(productId)
+                // window.location.reload()
             }
         })}
 
     }
 
-    removeFromBasket(productId){
-        let removingUserDocument = doc(db, "Users", this.currentUser.uid)
-        let removingUserCart = collection(removingUserDocument, "Cart")
-        let selectedRemovingDocument = doc(removingUserCart, productId)
+    displayAddModal(productId){
+        const selectedProduct = this.allProducts.find((product) => {
+            return product.id === productId
+        })
 
-        getDoc(selectedRemovingDocument).then((snapshot) => {
+        this.$addedModal.style.display = "flex"
+        this.$addedModalMessage.innerHTML = `1 <span>${selectedProduct.title}</span> has been added to your basket!<span class="material-symbols-outlined bob_icon">check_circle</span>`
 
-            if(snapshot.exists()){
-                let productData = snapshot.data()
-                let newQuantity = productData.quantity - 1
-                setDoc(selectedRemovingDocument, {
-                    quantity: newQuantity
-                }, {merge: true})
-
-                if(productData.quantity === 1){                
-                deleteDoc(selectedRemovingDocument)
-            } 
-
-            } 
-           
-        })        
-       
-    }
+        setTimeout(() => {
+            this.$addedModal.style.display = "none"
+        }, 6000)
+    }    
 
      addToBasket(productId){
         const selectedProduct = this.allProducts.find((product) => {
             return product.id === productId
         })
+
         this.basket.push(selectedProduct)    
-        // console.log(this.basket)  
+        
         const userDocument = doc(db, "Users", this.currentUser.uid)
 
         const userCartCollection = collection(userDocument, "Cart")
@@ -200,6 +196,38 @@ class App {
         }        
 
         })        
+    }
+
+   removeFromBasket(productId){
+
+        let removingUserDocument = doc(db, "Users", this.currentUser.uid)
+        let removingUserCart = collection(removingUserDocument, "Cart")
+        let selectedRemovingDocument = doc(removingUserCart, productId)
+
+        getDoc(selectedRemovingDocument).then((snapshot) => {
+
+            if(snapshot.exists()){
+
+                let productData = snapshot.data()
+
+                if(productData.quantity === 1){
+
+                    deleteDoc(selectedRemovingDocument).then(() => {
+                        window.location.reload()
+                    })
+
+                } else {
+
+                    let newQuantity = productData.quantity - 1
+
+                    setDoc(selectedRemovingDocument, {
+                        quantity: newQuantity
+                    }, {merge: true}).then(() => {
+                        window.location.reload()
+                    })
+                }
+            }
+        })
     }
 
     createAccount(event){
@@ -289,7 +317,7 @@ class App {
                             </div>                            
                             <div class="product_price">$${eachProduct.product.price}</div>
                             <div class="product_category"> Category: ${eachProduct.product.category}</div>
-                            <div class="product_amount"> Amount: ${eachProduct.quantity}</div>
+                            <div class="product_amount"> Quantity: ${eachProduct.quantity}</div>
                             <button class="remove_from_basket" data-product-id="${eachProduct.product.id}">Remove from cart</button>
                         </div> `
         }).join("")
@@ -303,7 +331,7 @@ class App {
         }, 0)
 
         this.$cartSummaryContainer.innerHTML = ` <div class="total_items">Total: ${cartItems} items</div>
-                                                 <div class="total_price">$${cartTotal}</div>`       
+                                                 <div class="total_price">$${cartTotal.toFixed(2)}</div>`       
     }   
 }
 
