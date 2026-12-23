@@ -1,0 +1,443 @@
+@media (max-width: 1540px) {
+
+    .nav-middle{
+        justify-content: center;
+        gap: 7%;
+    } 
+
+}
+
+@media (max-width: 1425px) {
+
+    .nav-middle{
+        width: 42%;
+        font-size: 1.35rem;
+    } 
+
+    .login_or_sign_up{       
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .login-section{
+        margin: 0;
+    }
+
+    .login-section img{
+        width: 350px;
+    }
+
+    .status{
+        font-size: 0.8rem;
+    }
+
+    #password_input{
+        margin: 0;
+    }   
+
+}
+
+@media (max-width: 1300px) {
+
+    .login-container{
+        margin-bottom: 0.5em;
+    }
+
+    .welcome{
+        flex-direction: column;
+        gap: 0.25em;
+    }
+}
+
+@media (max-width: 1285px) {
+    .logo-2{
+        width: 400px;
+    }
+}
+
+
+@media (max-width: 1265px) {
+
+    .nav-middle{
+        display: none;
+    } 
+
+    .menu-icon-container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .menu-icon{
+    display: block;
+    scale: 1.125;
+    padding: 0.5em;
+    margin-right: 0.25em;
+    cursor: pointer;
+    }
+
+}
+
+@media (max-width: 1055px) {
+
+    .login-container{
+        gap: 0;
+    }
+
+    .login_hero{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .login_hero_left{
+        width: 100%;
+        height: inherit;
+        aspect-ratio: 40 / 5;
+    }
+
+    .login_hero_middle{
+        width: 90%;
+        margin-top: 1em;
+    }
+
+    .status h1{
+        margin: 0.25em 0;
+        margin-bottom: 0.5em;
+    }
+
+    .email{
+        width: 100%;
+    }
+    .password{
+        width: 100%;
+    }
+
+    
+    .login_or_sign_up{       
+        flex-direction: row;
+        gap: 1em;
+    }
+
+     .login_hero_right{
+       display: none;
+    }
+
+    .welcome{
+        margin-bottom: 1em;
+    }
+
+    .login_hero-2{
+        padding-top: 0;
+    }
+   
+}
+
+
+
+@media (max-width: 850px) {
+    #sign_up_button{
+        padding: 0.25em 0.75em;
+        display: flex;
+        align-items: center;
+    }
+     #sign_up_button span{
+        font-size: 1.25rem;
+    }
+
+    #login_button{
+        padding: 0.25em 0.75em;
+        display: flex;
+        align-items: center;
+    }
+     #login_button span{
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 800px) {
+
+        .logo{
+            width: 300px;
+        }
+
+        .nav-right{
+            height: 100%;
+        }
+
+        #sign_out{
+            font-size: 0.85rem;
+            height: 100%;            
+        }
+
+        .nav-right a{
+            display: block;
+            height: 100%;
+        }
+
+        .cart-button{
+            padding: 1.125em 1.5em;
+            height: 100%;
+        }
+
+}
+
+
+@media (max-width: 750px) {
+    .login_hero_left-2{
+        height: 400px;
+    }
+    .login_hero_middle-2{
+        height: 400px;
+    }
+    .login_hero_right-2{
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 720px) {
+
+        .navbar{
+            height: 55px;
+        }
+
+        .logo{
+            width: 275px;
+        }
+
+        .sign-out-span{
+            display: none;
+        }
+        #logout{
+            display: block;
+        }
+
+        .cart-button{
+            padding: 1.125em 1.25em;
+        }
+
+        .search-icon{
+            margin-right: 0.125em;
+        }
+
+        .menu-icon{
+            margin-right: 0;
+        }
+}
+
+@media (max-width: 630px) {
+       .logo{
+        width: 225px;
+       }
+
+       .navbar{
+        height: 50px;
+       }
+
+       .menu-icon{
+        scale: 1;
+       }
+
+       .search-icon{
+        scale: 0.95;
+       }
+
+       #logout{
+        scale: 0.85;
+       }
+
+       #sign_out{
+        padding: 0 1em;
+       }
+
+       .cart-button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 1em;
+       }
+
+       .shopping-bag{
+        scale: 0.85;
+    
+       }
+
+       .search-icon{
+        margin: 0;
+        
+       }
+
+       .outer-search-icon{
+        padding-left: 0;
+        
+       }
+
+       .menu-icon{
+        margin: 0;
+       }
+
+       /* more style specifically for login */
+       .login-section img{
+        width: 275px;
+       }
+       .status{
+        font-size: 0.7rem;
+       }
+       .email input{
+        font-size: 0.9rem;
+       }
+       .email{
+        width: 85%;
+       }
+       .password input{
+        font-size: 0.9rem;
+       }
+       .password{
+        width: 85%;
+       }
+
+       .welcome{
+        font-size: 0.7rem;
+       }
+       .welcome img{
+        width: 225px;
+       }
+}
+
+
+@media (max-width: 590px) {
+
+        .welcome_modal{
+            width: 100%;
+            padding-left: 0.5em;
+        }
+
+        .navbar{
+            width: 100%; 
+            padding-left: 0.5em;   
+        }
+
+        .browser-container{
+            width: 100%;
+        }
+        
+
+       .logo{
+        width: 225px;
+       }
+
+}
+
+@media (max-width: 502px) { 
+
+    .login-section img{
+        width: 250px;
+    }
+
+    .login_hero_middle{
+        width: 100%;
+    }
+
+    .login-container{
+        padding-top: 1em;
+        padding-bottom: 1em;
+        margin-left: 1.5em;
+        margin-right: 1.5em;
+    }
+
+    .login_hero_middle{
+        margin-top: 0;
+    }
+    
+     .login_hero_left{
+       display: none;
+    }
+
+    #sign_up_button{
+        padding: 0.25em 0.75em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+     #sign_up_button span{
+        font-size: 0.85rem;
+    }
+
+    #login_button{
+        padding: 0.25em 0.75em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        
+    }
+     #login_button span{
+        font-size: 0.85rem;
+    }
+    .login_or_sign_up span{
+        font-size: 0.9rem;
+    }
+
+     .login_or_sign_up{
+        width: 100%;
+     }
+     .login_div{
+        display: flex;
+        justify-content: flex-end;
+        width: 50%;
+     }
+     .sign-up{
+        width: 50%;
+     }
+     .sign-up a{
+        width: 100%;
+     }
+}
+
+
+
+@media (max-width: 450px) {       
+       
+        .sign-out{
+            display: none;
+        }
+        #sign_out{
+        padding: 0 0.65em;
+       }
+       
+       .outer-search-icon{
+            display: none;
+       }
+        /* more style specifically for login */
+       .status{
+            font-size: 0.65rem ;
+        }
+        .email{
+            width: 100%;
+        }
+        .password{
+            width: 100%;
+        }
+      
+}
+
+@media (max-width: 415px) {
+        .welcome_modal{
+            font-size: 0.85rem;
+        }     
+}
+
+@media (max-width: 415px) {
+    .login-container{
+        margin-top: 1em;
+        margin-left: 1em;
+        margin-right: 1em;
+    }
+}
+
+@media (max-width: 345px) {
+        .logo{
+            width: 200px;
+        }
+
+}

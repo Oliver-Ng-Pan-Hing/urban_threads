@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="style_login.css">
+    <link rel="stylesheet" href="responsive_login.css">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -44,10 +45,20 @@
             </div>         
 
             <div class="nav-right">
-                <div class="search-icon">
+
+                <div class="menu-icon-container">
+                    <span class="material-symbols-outlined menu-icon">menu</span>
+                </div>
+
+                <div class="search-icon outer-search-icon">
                     <span class="material-symbols-outlined search-icon">search</span>
-                </div>             
-                <div id="sign_out" class="sign-out">Sign Out</div>                                   
+                </div>  
+
+                <div id="sign_out" class="sign-out">
+                    <span class="sign-out-span">Sign Out</span> 
+                    <span id="logout" class="material-symbols-outlined logout">logout</span>
+                </div> 
+                
                 <a href="cart.html" target="_blank">
                     <button class="cart-button">
                         <span class="material-symbols-outlined shopping-bag">shopping_bag</span>
@@ -89,13 +100,13 @@
                             
                         </div>
                         <div class="login_or_sign_up">
-                            <a href="index.html">
-                                <button id="login_button" type="submit" class="login">Login</button>
+                            <a class="login_div" href="index.html">
+                                <button id="login_button" type="submit" class="login"><span>Login</span></button>
                             </a>                        
                             <span>or</span>
                             <div class="sign-up">
                                 <a href="">       
-                                    <button id="sign_up_button" type="submit" class="sign-up-button">Sign Up</button>
+                                    <button id="sign_up_button" type="submit" class="sign-up-button"><span>Sign Up</span></button>
                                 </a>
                             </div>
                         </div>
