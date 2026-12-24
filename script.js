@@ -85,11 +85,18 @@ class App {
     // buttons
         this.$loginButton = document.getElementById("login_button")
         this.$signUpButton = document.getElementById("sign_up_button")
-        this.$signOutButton = document.getElementById("sign_out")     
+        this.$signOutButton = document.getElementById("sign_out")  
+        this.$signOutButton2 = document.getElementById("sign_out2")  
+
         
     // signOut
          if(this.$signOutButton){
          this.$signOutButton.addEventListener("click", (event) => {
+               this.signOut()
+        })}
+
+        if(this.$signOutButton2){
+         this.$signOutButton2.addEventListener("click", (event) => {
                this.signOut()
         })}
 
