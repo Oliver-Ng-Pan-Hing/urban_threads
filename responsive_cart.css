@@ -1,5 +1,10 @@
 @media (max-width: 1540px) {
 
+    .product_image{
+        height: inherit;
+        aspect-ratio: 3 / 3.5;
+    }
+
     .nav-middle{
         justify-content: center;
         gap: 7%;
@@ -13,6 +18,17 @@
         width: 42%;
         font-size: 1.35rem;
     } 
+
+}
+
+@media (max-width: 1350px) {
+    .product_container{
+        margin-top: 1.25em;
+        width: 40%;
+    }
+    .cart_summary_container{
+        width: 35%;
+    }
 
 }
 
@@ -44,29 +60,17 @@
 
 }
 
-@media (max-width: 1220px) {
-      
-}
-            
-@media (max-width: 1210px) {
-       
-}
-
-@media (max-width: 1150px) {
-       
-}
-
 @media (max-width: 1055px) {
-       
+
+    .product_container{
+        width: 65%;
+    }
+
+    .cart_summary_container{
+        width: 60%;
+    }
 }
 
-@media (max-width: 925px) {
-       
-}
-
-@media (max-width: 850px) {
-      
-}
 
 @media (max-width: 800px) {
 
@@ -92,7 +96,33 @@
             padding: 1.125em 1.5em;
             height: 100%;
         }
+        /* styles for cart specifically */
+        .cart_details_container{
+            flex-direction: column-reverse;
+            align-items: center;
+        }
 
+         .product_container{
+            width: 45%;
+        }
+        .cart_heading{
+            margin-top: 1.5em;
+        }
+
+        .cart_heading h1 {
+            font-size: 1.6rem;
+        }
+
+        .cart_summary_container{
+            width: 100%;
+        }
+        .cart_summary_container h2{
+            font-size: 1.6rem;
+        }
+
+        .cart_product_container{
+            justify-content: center;
+        }
 }
 
 @media (max-width: 720px) {
@@ -199,14 +229,24 @@
             width: 100%;
         }
         
-
        .logo{
         width: 225px;
        }
 
 }
 
-@media (max-width: 450px) {       
+@media (max-width: 500px) { 
+     .product_image{
+        height: inherit;
+        aspect-ratio: 3 / 3.25;
+    }
+    .product_container{
+        width: 80%;
+    }
+
+}
+
+@media (max-width: 450px) { 
        
         .sign-out{
             display: none;
@@ -223,7 +263,7 @@
 
 @media (max-width: 415px) {
         .welcome_modal{
-            font-size: 0.85rem;
+            font-size: 0.8rem;
         }
         
 }

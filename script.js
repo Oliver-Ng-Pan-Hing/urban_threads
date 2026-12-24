@@ -144,16 +144,23 @@ class App {
             }
         })}
 
-        if(this.$menuIconContainer.style.display = "flex"){
-            this.$menuIconContainer.addEventListener("click", (event) => {    
-                console.log("test")        
+        if(getComputedStyle(this.$menuIconContainer).display === "flex"){
+            this.$menuIconContainer.addEventListener("click", (event) => {                           
                 this.expandNav()
         })  
         }
+
+        document.addEventListener("click", (event) => {
+
+        if (!this.$menuIconContainer.contains(event.target)) {
+            this.$menuNav.style.display = "none"
+        }
+
+        })
     }
 
     expandNav(){        
-        this.$menuNav.style.display = "flex"
+        this.$menuNav.style.display = "flex"      
     }
 
     displayAddModal(productId){
@@ -335,7 +342,7 @@ class App {
         }, 0)
 
         this.$cartSummaryContainer.innerHTML = ` <div class="total_items">Total: ${cartItems} items</div>
-                                                 <div class="total_price">$${cartTotal.toFixed(2)}</div>`       
+                                                 <div class="total_price"> Total Price: $${cartTotal.toFixed(2)}</div>`       
     }   
 }
 

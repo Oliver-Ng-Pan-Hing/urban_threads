@@ -147,7 +147,7 @@ a{
     align-items: flex-end;
     margin-top: 0.5em;
     margin-left: 0.25em;
-    padding: 0.25em;
+    /* padding: 0.25em; */
     position: absolute;
     top: 100%;
     left: -300%;
@@ -162,7 +162,19 @@ a{
 }
 
 .menu_nav .nav-link{
+    padding: 0.25em 0.25em;
     color: var(--color-background);
+}
+
+.active_a{
+    text-align: end;
+    width: 100%;
+}
+
+.active_link{
+    width: 100%;
+    background-color: var(--color-secondary)
+
 }
 
 .search-icon{
