@@ -131,6 +131,12 @@ a{
     color: var(--color-background);
 }
 
+.logout_nav{
+    scale: 2.25;
+    margin-right: 0.25em;
+    margin-bottom: 1.25em;
+}
+
 #logout{
     display: none;
 }
