@@ -167,6 +167,9 @@ input{
 
 .login{
     padding: 0.5em 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     
     font-size: 1.7rem;
     background-color: var(--color-brown);
@@ -174,6 +177,9 @@ input{
     outline: none;
     border: none;
     transition: 0.1s;
+}
+.login span{
+    font-size: 1.5rem;
 }
 .login:hover{
     background-color: var(--color-secondary);
@@ -193,6 +199,9 @@ input{
 .sign-up button{
     cursor: pointer;
     padding: 0.5em 1.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     
     font-size: 1.7rem;
     background-color: var(--color-brown);
@@ -201,6 +210,10 @@ input{
     border: none;
     transition: 0.1s;
 }
+.sign-up button span{
+    font-size: 1.5rem;
+}
+
 .sign-up button:hover{
     background-color: var(--color-secondary);
     cursor: pointer;

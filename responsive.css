@@ -179,6 +179,10 @@
         .navbar{
             height: 55px;
         }
+        .menu_nav{
+            left: -340%;
+        }
+        
 
         .logo{
             width: 275px;
@@ -359,7 +363,11 @@
 
 }
 
-@media (max-width: 450px) {       
+@media (max-width: 450px) {  
+    
+        .menu_nav{
+            margin-top: 0.25em;
+        }
        
         .sign-out{
             display: none;

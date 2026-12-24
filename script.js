@@ -10,17 +10,6 @@ import {
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
 
-class User {
-
-    constructor(name, email) {
-
-        this.name = name;
-        this.email = email;
-
-    }
-
-}
-
 class App {
     constructor(){
     // current user
@@ -28,6 +17,11 @@ class App {
     
     // all products
     this.allProducts = []
+
+    //menu-icon-container variable for exapnding
+    this.$menuIconContainer = document.querySelector(".menu-icon-container")
+    this.$navMiddle = document.querySelector(".nav-middle")
+    this.$menuNav = document.querySelector(".menu_nav")
 
     // basket/cart
     this.basket = []
@@ -85,8 +79,8 @@ class App {
         this.$hasAccount = document.getElementById("has_account")
 
     // add modal
-    this.$addedModal = document.querySelector(".added_modal")
-    this.$addedModalMessage = document.querySelector(".added_modal_message")
+        this.$addedModal = document.querySelector(".added_modal")
+        this.$addedModalMessage = document.querySelector(".added_modal_message")
 
     // buttons
         this.$loginButton = document.getElementById("login_button")
@@ -150,6 +144,16 @@ class App {
             }
         })}
 
+        if(this.$menuIconContainer.style.display = "flex"){
+            this.$menuIconContainer.addEventListener("click", (event) => {    
+                console.log("test")        
+                this.expandNav()
+        })  
+        }
+    }
+
+    expandNav(){        
+        this.$menuNav.style.display = "flex"
     }
 
     displayAddModal(productId){
