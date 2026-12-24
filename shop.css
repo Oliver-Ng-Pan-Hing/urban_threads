@@ -24,12 +24,16 @@ main{
 
 .added_modal_message{
     display: flex;
+    flex-direction: column;
+    text-align: center;
     align-items: center;
     gap: 0.75em;
     background-color: var(--color-espresso);
     padding: 1em;
     color: var(--color-sand);
     border-radius: 1em;
+
+    width: 50%;
   
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
 
